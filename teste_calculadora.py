@@ -12,3 +12,4 @@ def subtrair (a, b):
 print(calculadora.somar(1, 2))
 print(calculadora.subtrair(1, 2))
 print(calculadora.multiplicar(1, 2))
+print(calculadora.dividir(1, 2))
